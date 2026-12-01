@@ -3,17 +3,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>코드앤무드 | CODE &amp; MOOD — Digital Product Studio &amp; B2B Lab</title>
-  <meta name="description" content="소개팅·데이팅 앱(Flutter), 취향 살롱 커뮤니티, 사주·심리 AI 모델 개발, B2B 기업용 웹 솔루션 구축 및 200+ 거래처 메일 자동화 전문 에이전시 코드앤무드(대표 안심향).">
-  <meta name="keywords" content="코드앤무드, 안심향, 소개팅앱개발, 데이팅앱, 모임앱, dreamt2004, 드림테크, datating_test, Flutter, 웹에이전시, 메일자동화, SEO1위, 풀스택개발자">
+  <title>코드앤무드 · CODE &amp; MOOD — 안심향 | 디지털 프로덕트 스튜디오</title>
+  <meta name="description" content="소개팅·데이팅 앱(Flutter), 취향 기반 모임 커뮤니티, 사주·심리 AI, B2B 기업 웹 플랫폼과 200+ 거래처 메일·성적서 자동화까지. 기획부터 개발·운영을 1인이 직접 책임지는 안심향 대표의 디지털 프로덕트 스튜디오 코드앤무드.">
+  <meta name="keywords" content="코드앤무드, 안심향, 풀스택 개발자, Flutter 개발, Next.js, Firebase, 소개팅앱, 데이팅앱, B2B 웹개발, 메일 자동화, 드림테크, 포트폴리오">
 
-  <!-- OpenGraph Metadata for Semantic Social Sharing -->
-  <meta property="og:title" content="코드앤무드 | CODE &amp; MOOD — Digital Product Studio">
-  <meta property="og:description" content="코드로 감각을 짓고, 무드로 프로덕트를 완성합니다. 안심향 대표 1인 전담제 디지털 프로덕트 에이전시.">
+  <meta property="og:title" content="코드앤무드 · CODE &amp; MOOD — 안심향 디지털 프로덕트 스튜디오">
+  <meta property="og:description" content="코드로 감각을 짓고, 무드로 프로덕트를 완성합니다. 기획·개발·운영을 직접 책임지는 1인 전담 스튜디오.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://codeandmood.com/">
+  <meta property="og:url" content="https://ahn-works.github.io/code-and-mood/">
 
-  <!-- Schema.org Structured Data (JSON-LD) for Search Engines -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -22,60 +20,51 @@
     "founder": {
       "@type": "Person",
       "name": "안심향",
-      "jobTitle": "대표 / 풀스택 엔지니어",
+      "jobTitle": "대표 / 풀스택 프로덕트 엔지니어",
       "sameAs": [
-        "https://github.com/ansimhyang60",
+        "https://github.com/ahn-works",
         "https://jackupnaeyeong.notion.site/Portfolio-12f68a59965081968d3adb2b8a826638?pvs=73"
       ]
     },
     "telephone": "0502-6827-5011",
     "email": "contact@codeandmood.com",
     "taxID": "756-10-03318",
-    "description": "소개팅/데이팅 모바일 앱(Flutter), 취향 모임 커뮤니티, 사주·심리 AI 모델 개발, B2B 기업 홈페이지, 200+ 거래처 메일 발송 자동화 및 인프라 유지관리",
-    "url": "https://codeandmood.com"
+    "description": "소개팅/데이팅 모바일 앱(Flutter), 취향 모임 커뮤니티, 사주·심리 AI, B2B 기업 웹 플랫폼(Next.js·Firebase), 200+ 거래처 메일·성적서 자동화 및 인프라 운영",
+    "url": "https://ahn-works.github.io/code-and-mood/"
   }
   </script>
 
-  <!-- Google Fonts: Plus Jakarta Sans, Pretendard & JetBrains Mono for Technical Precision -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Pretendard:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <!-- =========================================================================
-       1. GLOBAL NAVIGATION BAR (GNB - 최상단 고정 메인 네비게이션)
+       GLOBAL NAVIGATION BAR (GNB)
        ========================================================================= -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
-      <!-- Brand Wordmark -->
-      <a href="#home" class="brand-link" onclick="window.navigateTo('home'); return false;">
+      <a href="#home" class="brand-link" onclick="window.navigateTo('home'); return false;" aria-label="코드앤무드 홈">
         <span class="brand-wordmark">CODE &amp; MOOD</span>
-        <span class="brand-tag">STUDIO &amp; B2B LAB</span>
+        <span class="brand-tag">안심향 스튜디오</span>
       </a>
 
-      <!-- GNB Menu Items (Page View Switcher) -->
       <nav class="studio-nav" aria-label="메인 네비게이션">
         <ul class="nav-menu" id="gnbList">
           <li><button type="button" class="nav-item active" data-page="home" onclick="window.navigateTo('home')">홈</button></li>
-          <li><button type="button" class="nav-item" data-page="about" onclick="window.navigateTo('about')">회사소개</button></li>
-          <li><button type="button" class="nav-item" data-page="services" onclick="window.navigateTo('services')">사업영역</button></li>
-          <li><button type="button" class="nav-item" data-page="portfolio" onclick="window.navigateTo('portfolio')">실제 포트폴리오</button></li>
-          <li><button type="button" class="nav-item" data-page="estimate" onclick="window.navigateTo('estimate')">실시간 견적 &amp; 의뢰</button></li>
+          <li><button type="button" class="nav-item" data-page="about" onclick="window.navigateTo('about')">소개·역량</button></li>
+          <li><button type="button" class="nav-item" data-page="services" onclick="window.navigateTo('services')">작업 분야</button></li>
+          <li><button type="button" class="nav-item" data-page="portfolio" onclick="window.navigateTo('portfolio')">포트폴리오</button></li>
+          <li><button type="button" class="nav-item" data-page="estimate" onclick="window.navigateTo('estimate')">견적·문의</button></li>
         </ul>
       </nav>
 
-      <!-- Right Contact Action -->
       <div class="header-actions">
-        <a href="tel:0502-6827-5011" class="header-tel-pill">
-          <span class="tel-pulse-dot"></span>
-          0502-6827-5011
-        </a>
-        <button type="button" class="btn-studio-cta" id="headerInquiryBtn">
-          프로젝트 의뢰 &rarr;
-        </button>
+        <a href="tel:0502-6827-5011" class="header-tel-pill">0502-6827-5011</a>
+        <button type="button" class="btn-studio-cta" id="headerInquiryBtn">프로젝트 문의</button>
         <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기">
           <span class="bar"></span>
           <span class="bar"></span>
@@ -85,1002 +74,649 @@
   </header>
 
   <!-- =========================================================================
-       2. LOCAL NAVIGATION BAR (LNB - 뷰별 동적 서브 콘솔 스트립)
+       LOCAL NAVIGATION BAR (LNB)
        ========================================================================= -->
   <nav class="studio-lnb-strip" id="studioLnbStrip" aria-label="서브 네비게이션">
     <div class="container lnb-container">
       <div class="lnb-current-badge">
-        <span class="lnb-kicker">// VIEW</span>
-        <strong class="lnb-current-title" id="lnbCurrentTitle">홈 (Overview &amp; Highlights)</strong>
+        <strong class="lnb-current-title" id="lnbCurrentTitle">홈</strong>
       </div>
-      <div class="lnb-tabs-group" id="lnbTabsGroup">
-        <!-- Injected dynamically via script.js based on active page -->
-      </div>
+      <div class="lnb-tabs-group" id="lnbTabsGroup"></div>
     </div>
   </nav>
 
-  <!-- Mobile Drawer Menu -->
+  <!-- Mobile Drawer -->
   <div class="mobile-drawer" id="mobileDrawer">
     <ul class="drawer-nav">
-      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('home'); closeMobileMenu();">01. 홈 (대시보드 하이라이트)</button></li>
-      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('about'); closeMobileMenu();">02. 회사소개 (대표 안심향 &amp; 4대 원칙)</button></li>
-      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('services'); closeMobileMenu();">03. 사업영역 (4대 핵심 분야 상세)</button></li>
-      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('portfolio'); closeMobileMenu();">04. 실제 포트폴리오 (GitHub &amp; 라이브 데모)</button></li>
-      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('estimate'); closeMobileMenu();">05. 실시간 견적 &amp; 프로젝트 의뢰</button></li>
+      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('home'); closeMobileMenu();">홈</button></li>
+      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('about'); closeMobileMenu();">소개 · 기술 역량</button></li>
+      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('services'); closeMobileMenu();">작업 분야</button></li>
+      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('portfolio'); closeMobileMenu();">포트폴리오</button></li>
+      <li><button type="button" class="drawer-btn" onclick="window.navigateTo('estimate'); closeMobileMenu();">견적 · 문의</button></li>
     </ul>
     <div class="drawer-footer">
-      <p style="font-family: var(--font-mono); font-size: 0.9rem; margin-bottom: 12px; color: var(--text-title); font-weight: 700;">대표 직통: 0502-6827-5011</p>
-      <button type="button" class="btn-studio-cta btn-block" onclick="openInquiryModal(); closeMobileMenu();">프로젝트 상담 신청</button>
+      <p class="drawer-tel">대표 직통 · 0502-6827-5011</p>
+      <button type="button" class="btn-studio-cta btn-block" onclick="openInquiryModal(); closeMobileMenu();">프로젝트 문의하기</button>
     </div>
   </div>
 
-  <!-- MAIN DYNAMIC CONTENT CONTAINER (5 DEDICATED SPA VIEWS) -->
   <main class="studio-main" id="mainApp">
 
     <!-- =========================================================================
-         PAGE VIEW 1: HOME (대시보드형 종합 하이라이트 & 2대 플래그십 쇼케이스)
+         VIEW 1 · HOME
          ========================================================================= -->
     <section class="page-view active" id="view-home">
-      <!-- Spacious Editorial Studio Hero -->
       <div class="studio-hero">
         <div class="container hero-container">
-          <!-- Live Status Pill -->
-          <div class="hero-status-pill">
-            <span class="status-pulse-dot"></span>
-            <span class="status-text">AVAILABLE FOR NEW BUILDS &bull; 24/7 B2B WEB CARE</span>
-          </div>
+          <span class="hero-kicker">디지털 프로덕트 스튜디오 · 안심향</span>
 
-          <!-- Confident Editorial Headline -->
           <h1 class="hero-title">
             코드로 감각을 짓고,<br>
-            <span class="hero-title-accent">무드로 프로덕트를 완성합니다.</span>
+            무드로 프로덕트를 완성합니다.
           </h1>
 
-          <!-- Generous Breathing Room Manifesto -->
           <div class="hero-manifesto-wrap">
             <p class="manifesto-primary">
-              소개팅·데이팅 앱, 취향 기반 모임 커뮤니티, 사주·심리 AI 모델 개발부터<br class="desktop-br">
-              B2B 기업용 웹 솔루션 구축과 인프라 운영 관리까지.
+              소개팅·데이팅 앱과 취향 기반 모임 커뮤니티, 사주·심리 AI부터
+              B2B 기업 웹 플랫폼 구축과 운영·자동화까지.
             </p>
-
-            <div class="manifesto-signature-block">
-              <span class="sig-badge">DIRECT LEADERSHIP</span>
-              <p class="signature-text">
-                외주 재하청 없는 <strong>안심향 대표 1인 전담제</strong>로 기획부터 아키텍처 설계, 핵심 코드 구현, 스토어 배포까지 전 과정을 직접 책임집니다.
-              </p>
-            </div>
+            <p class="signature-text">
+              외주 재하청 없이, <strong>안심향이 직접</strong> 기획·아키텍처 설계·코드 구현·배포·운영까지 전 과정을 맡습니다.
+            </p>
           </div>
 
-          <!-- Hero Action Cluster -->
           <div class="hero-cta-cluster">
-            <button type="button" class="btn-primary-pill" onclick="window.navigateTo('portfolio')">
-              실제 포트폴리오 보기 &rarr;
-            </button>
-            <button type="button" class="btn-outline-pill" onclick="window.navigateTo('estimate')">
-              실시간 견적 시뮬레이터 &rarr;
-            </button>
-            <div class="hero-direct-badge">
-              <span class="direct-lbl">대표 직통 문의</span>
-              <a href="tel:0502-6827-5011" class="direct-num">0502-6827-5011</a>
-            </div>
+            <button type="button" class="btn-primary-pill" onclick="window.navigateTo('portfolio')">포트폴리오 보기</button>
+            <button type="button" class="btn-outline-pill" onclick="window.navigateTo('about')">기술 역량 보기</button>
           </div>
 
-          <!-- 5-Column High-Impact Telemetry Strip -->
+          <!-- Honest capability strip (no fabricated metrics) -->
           <div class="hero-trust-strip">
             <div class="trust-col">
-              <span class="t-number">SERP 1위</span>
-              <span class="t-caption">구글 &amp; 네이버 상단 노출 입증<br><strong>(주)드림테크 공식 사이트</strong></span>
+              <span class="t-number">Flutter · Next.js</span>
+              <span class="t-caption">모바일 앱부터 B2B 웹까지<br>직접 설계하는 풀스택 범위</span>
             </div>
-            <div class="trust-divider"></div>
             <div class="trust-col">
               <span class="t-number">200+ 거래처</span>
-              <span class="t-caption">메일 발송 자동화 파이프라인<br><strong>성적서·보고서 대량 발송</strong></span>
+              <span class="t-caption">성적서 PDF 자동 생성 ·<br>메일 발송 자동화 운영 중</span>
             </div>
-            <div class="trust-divider"></div>
             <div class="trust-col">
-              <span class="t-number">0% 재하청</span>
-              <span class="t-caption">외주 하청 없는<br><strong>대표 1인 전담 책임제</strong></span>
+              <span class="t-number">검색 상단 노출</span>
+              <span class="t-caption">구조화 마크업 기반 SEO로<br>구글·네이버 상위 노출 운영</span>
             </div>
-            <div class="trust-divider"></div>
             <div class="trust-col">
-              <span class="t-number">100% 이관</span>
-              <span class="t-caption">GitHub 소스코드 &amp; 클라우드<br><strong>인프라 최고 관리자 권한</strong></span>
-            </div>
-            <div class="trust-divider"></div>
-            <div class="trust-col">
-              <span class="t-number">24/7 케어</span>
-              <span class="t-caption">클라우드 무중단 헬스체크 &amp;<br><strong>365일 사후 케어 파트너십</strong></span>
+              <span class="t-number">소스·인프라 이관</span>
+              <span class="t-caption">GitHub 소스코드와 클라우드<br>관리 권한 전량 고객 이관</span>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Home Section: Flagship 2 Works Preview -->
+      <!-- Flagship Highlights -->
       <div class="container section-padding-sub" id="sec-works-preview">
         <div class="section-title-wrap">
-          <span class="studio-eyebrow">// FLAGSHIP SHOWCASE</span>
-          <h2 class="page-main-title">대표 프로젝트 하이라이트</h2>
-          <p class="page-main-desc">소셜 B2C 모바일 앱과 엔터프라이즈 B2B 웹 솔루션을 완벽히 아우릅니다.</p>
+          <span class="studio-eyebrow">대표 프로젝트</span>
+          <h2 class="page-main-title">두 개의 축 — 소셜 앱과 B2B 플랫폼</h2>
+          <p class="page-main-desc">소비자용(B2C) 모바일 소셜 앱과 기업용(B2B) 웹·자동화 시스템을 한 사람이 처음부터 끝까지 만듭니다.</p>
         </div>
 
-        <div class="showcase-grid">
+        <div class="flagship-stack">
 
-          <!-- Flagship 01: Flutter Dating App -->
-          <article class="showcase-card flagship-card">
-            <div class="card-content">
-              <div class="card-meta">
-                <span class="meta-badge accent-blue">MOBILE SOCIAL APP</span>
-                <span class="meta-tag">안심향 대표 직접 기획 &amp; 개발</span>
-              </div>
-              <h3 class="card-title">모바일 소개팅 &amp; 데이팅 앱 (datating_test)</h3>
-              <p class="card-description">
-                Flutter/Dart 기반 크로스플랫폼 소셜 매칭 앱. 위치 기반 유저 추천 알고리즘과 카드 스와이프 인터랙션, 
-                PASS 본인확인 모듈 연동, AI 기반 얼굴 진위 판별, 인앱결제(IAP) 구독 시스템을 안정적으로 구현했습니다.
-              </p>
-              <div class="card-tags-list">
-                <span class="tech-chip">Flutter 3</span>
-                <span class="tech-chip">Dart</span>
-                <span class="tech-chip">Social Discovery</span>
-                <span class="tech-chip">PASS 실명인증</span>
-                <span class="tech-chip">In-App Purchase</span>
-              </div>
-              <div class="card-action-row">
-                <a href="https://github.com/ahn-works/datating_test" target="_blank" rel="noopener noreferrer" class="btn-card-action">
-                  <span>GitHub 소스코드 ↗</span>
-                </a>
-                <a href="https://ahn-works.github.io/datating_test/" target="_blank" rel="noopener noreferrer" class="btn-card-action primary">
-                  <span>웹 라이브 데모 실행 ↗</span>
-                </a>
-              </div>
+          <!-- Flagship 01 : Dating App -->
+          <article class="work-card">
+            <div class="work-card-head">
+              <span class="work-cat cat-mobile">모바일 소셜 앱</span>
+              <span class="work-role">기획 · 개발 · 운영 단독 수행</span>
             </div>
-
-            <!-- Realistic Smartphone Mockup -->
-            <div class="card-visual">
-              <div class="phone-frame">
-                <div class="phone-screen">
-                  <div class="screen-top-bar">
-                    <span class="screen-brand">DATATING</span>
-                    <span class="tel-pulse-dot"></span>
-                  </div>
-                  <div class="dating-card-preview">
-                    <div class="dcard-img-placeholder">
-                      <div class="dcard-badge-vip">NEW PROFILE</div>
-                      <div class="dcard-match-score">98% MATCH</div>
-                    </div>
-                    <div class="dcard-info">
-                      <div class="dcard-name-row">
-                        <strong class="dcard-name">서은우, 27</strong>
-                        <span class="dcard-verify-check">✓ 인증</span>
-                      </div>
-                      <p class="dcard-tags">#디자인스타트업 #성수동 #주말러닝</p>
-                      <div class="dcard-buttons">
-                        <button type="button" class="d-btn pass" aria-label="패스">&times;</button>
-                        <button type="button" class="d-btn super" aria-label="슈퍼라이크">&starf;</button>
-                        <button type="button" class="d-btn like" aria-label="좋아요">&hearts;</button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <h3 class="work-title">소개팅·데이팅 매칭 앱</h3>
+            <p class="work-desc">
+              Flutter 기반 크로스플랫폼 소셜 매칭 앱입니다. 위치 기반 추천과 카드형 탐색, 실시간 채팅,
+              SMS 본인인증, 이미지 업로드·저장 파이프라인을 직접 설계하고 구현했습니다.
+            </p>
+            <ul class="work-contrib">
+              <li>Flutter 단일 코드베이스로 iOS·Android·Web 동시 대응</li>
+              <li>Firebase Firestore 실시간 데이터 모델 · 네이버 지도 API 기반 위치 매칭</li>
+              <li>SOLAPI SMS 본인인증 · Cloudflare R2 미디어 스토리지 연동</li>
+            </ul>
+            <div class="work-stack">
+              <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Cloudflare R2</span><span>네이버 지도 API</span><span>SOLAPI</span>
+            </div>
+            <div class="work-links">
+              <a href="https://github.com/ahn-works/datating_test" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub 소스코드 ↗</a>
+              <a href="https://ahn-works.github.io/datating_test/" target="_blank" rel="noopener noreferrer" class="btn-card-action primary">웹 데모 실행 ↗</a>
             </div>
           </article>
 
-          <!-- Flagship 02: (주)드림테크 B2B Enterprise & 200+ Mail Automation -->
-          <article class="showcase-card flagship-card flagship-card-dark">
-            <div class="card-content">
-              <div class="card-meta">
-                <span class="meta-badge accent-laser">INDUSTRIAL B2B &bull; VERCEL</span>
-                <span class="meta-tag verified-seo-glow">★ 구글 &amp; 네이버 1위 노출 입증</span>
-              </div>
-              <h3 class="card-title text-white">(주)드림테크 공식 B2B 플랫폼 &amp; 200+ 메일 자동화</h3>
-              <p class="card-description text-slate">
-                산업용 계측기 및 KOLAS 공인 교정 전문 기업 (주)드림테크의 공식 웹사이트를 제작하고 Vercel 클라우드 인프라를 무중단 운영 관리하고 있습니다.
-                검색 트렌드 키워드 선점과 시맨틱 Schema.org 마크업을 통해 <strong class="text-white">구글·네이버 검색 상단 1위</strong>를 선점했으며,
-                <strong class="text-laser">200개 이상 거래처 대상 성적서/보고서 자동 생성 및 대용량 메일 발송 파이프라인</strong>을 구축하여 수기 업무를 100% 자동화했습니다.
-              </p>
-
-              <!-- 4-Column Nexmora Telemetry Strip -->
-              <div class="telemetry-grid-dark">
-                <div class="telemetry-item">
-                  <span class="t-kicker">// GOOGLE SERP</span>
-                  <span class="t-val-laser">1위 상단 노출</span>
-                  <span class="t-sub">산업용 계측기·교정 선점</span>
-                </div>
-                <div class="telemetry-item">
-                  <span class="t-kicker">// AUTO MAILER</span>
-                  <span class="t-val-laser">200+ 거래처</span>
-                  <span class="t-sub">성적서/보고서 일괄 발송</span>
-                </div>
-                <div class="telemetry-item">
-                  <span class="t-kicker">// EDGE LATENCY</span>
-                  <span class="t-val-laser">0.42s</span>
-                  <span class="t-sub">웹 코어 바이탈 Grade A+</span>
-                </div>
-                <div class="telemetry-item">
-                  <span class="t-kicker">// INFRA SLA</span>
-                  <span class="t-val-laser">99.99%</span>
-                  <span class="t-sub">Vercel 무중단 헬스체크</span>
-                </div>
-              </div>
-
-              <div class="card-tags-list dark-tags">
-                <span class="tech-chip-dark laser-border">★ 200+ 거래처 메일 자동화</span>
-                <span class="tech-chip-dark">Vercel Serverless</span>
-                <span class="tech-chip-dark">SEO 1위 선점</span>
-                <span class="tech-chip-dark">Schema.org JSON-LD</span>
-                <span class="tech-chip-dark">24/7 SLA</span>
-              </div>
-
-              <div class="card-action-row">
-                <a href="https://dreamt2004.com/" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-laser">
-                  <span>dreamt2004.com 공식 사이트 방문 ↗</span>
-                </a>
-              </div>
+          <!-- Flagship 02 : Dreamtech B2B (REAL verified stack) -->
+          <article class="work-card work-card-dark" id="sec-dreamtech">
+            <div class="work-card-head">
+              <span class="work-cat cat-b2b">B2B 웹 플랫폼 · 업무 자동화</span>
+              <span class="work-role dark">단독 설계 · 개발 · 운영</span>
             </div>
-
-            <!-- Nexmora-Style Terminal Console Mockup -->
-            <div class="card-visual">
-              <div class="desktop-mockup-dark">
-                <div class="mockup-header-dark">
-                  <div class="console-indicator">
-                    <span class="con-dot"></span>
-                    <span class="con-title">SYSTEM CONSOLE // DREAMT-B2B</span>
-                  </div>
-                  <span class="browser-address-dark">https://dreamt2004.com</span>
-                  <span class="ssl-badge-laser">SSL ACTIVE</span>
-                </div>
-                <div class="mockup-body-dark">
-                  <div class="dt-badge-header">
-                    <span class="dt-tag-mono">KOLAS CALIBRATION &bull; GAS DETECTION</span>
-                    <span class="dt-status-pill">ONLINE</span>
-                  </div>
-                  <h4 class="dt-title-dark">신뢰할 수 있는 정밀 측정의 기준, (주)드림테크</h4>
-                  <div class="dt-stats-row">
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">SEARCH RANK</span>
-                      <strong class="sb-val">#1 TOP</strong>
-                    </div>
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">AUTO MAILER</span>
-                      <strong class="sb-val">200+ B2B</strong>
-                    </div>
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">INFRASTRUCTURE</span>
-                      <strong class="sb-val">VERCEL EDGE</strong>
-                    </div>
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">AVAILABILITY</span>
-                      <strong class="sb-val">99.99%</strong>
-                    </div>
-                  </div>
-                  <div class="dt-bottom-strip">
-                    <p class="dt-pulse-text">&bull; 200+ 거래처 교정성적서·보고서 자동 생성 및 메일 일괄 발송 파이프라인 가동 중</p>
-                  </div>
-                </div>
-              </div>
+            <h3 class="work-title">(주)드림테크 공식 플랫폼 &amp; 200+ 거래처 자동화</h3>
+            <p class="work-desc">
+              산업용 계측기·KOLAS 공인 교정 기업 (주)드림테크의 공식 웹 플랫폼과 관리자 시스템을 직접 구축하고 운영합니다.
+              제품·카탈로그·뉴스·견적을 비개발자가 직접 관리하는 CMS와, 200개 이상 거래처 대상 성적서·보고서 자동 생성 및 메일 발송 파이프라인을 만들었습니다.
+            </p>
+            <ul class="work-contrib">
+              <li>Next.js App Router 기반 공식 사이트 + 관리자 CMS(스마트 임포트·실시간 미리보기·배너/팝업 관리) 설계</li>
+              <li>nodemailer · pdf-lib · xlsx로 성적서/보고서 PDF 자동 생성 및 대량 메일 발송 자동화</li>
+              <li>next-sitemap·구조화 마크업 기반 SEO로 구글·네이버 검색 상단 노출, Vercel 무중단 운영</li>
+            </ul>
+            <div class="work-stack dark-stack">
+              <span class="stack-lead">Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Firebase</span><span>nodemailer</span><span>pdf-lib</span><span>Vercel</span>
+            </div>
+            <div class="work-links">
+              <a href="https://dreamt2004.com/" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-on-dark">dreamt2004.com 방문 ↗</a>
             </div>
           </article>
 
         </div>
 
-        <!-- Home Quick Navigation Portals Grid -->
+        <!-- Quick Nav Portals -->
         <div class="home-portals-grid">
-          <div class="portal-card" onclick="window.navigateTo('about')">
-            <div>
-              <span class="portal-num">VIEW 02 // ABOUT</span>
-              <h4 class="portal-title">회사소개 &amp; 4대 개발 원칙</h4>
-              <p class="portal-desc">안심향 대표 프로필, 재하청 0% 방침, 365일 고객 사후 케어 시스템 안내.</p>
-            </div>
-            <span class="portal-arrow">자세히 보기 &rarr;</span>
-          </div>
-
-          <div class="portal-card" onclick="window.navigateTo('services')">
-            <div>
-              <span class="portal-num">VIEW 03 // SERVICES</span>
-              <h4 class="portal-title">4대 핵심 사업영역</h4>
-              <p class="portal-desc">소개팅앱, 소모임 살롱 플랫폼, 사주 AI 모델, B2B 웹 &amp; 200+ 메일 자동화.</p>
-            </div>
-            <span class="portal-arrow">자세히 보기 &rarr;</span>
-          </div>
-
-          <div class="portal-card" onclick="window.navigateTo('portfolio')">
-            <div>
-              <span class="portal-num">VIEW 04 // PORTFOLIO</span>
-              <h4 class="portal-title">실제 포트폴리오 갤러리</h4>
-              <p class="portal-desc">GitHub 소스코드 열람, 웹 라이브 데모, 실제 운영 기업 웹사이트 레퍼런스.</p>
-            </div>
-            <span class="portal-arrow">자세히 보기 &rarr;</span>
-          </div>
-
-          <div class="portal-card" onclick="window.navigateTo('estimate')">
-            <div>
-              <span class="portal-num">VIEW 05 // ESTIMATE</span>
-              <h4 class="portal-title">실시간 견적 시뮬레이터</h4>
-              <p class="portal-desc">프로젝트 규모별 예상 비용과 개발 기간을 투명하게 계산하고 1:1 상담 신청.</p>
-            </div>
-            <span class="portal-arrow">자세히 보기 &rarr;</span>
-          </div>
+          <button type="button" class="portal-card" onclick="window.navigateTo('about')">
+            <span class="portal-num">01</span>
+            <span class="portal-title">소개 · 기술 역량</span>
+            <span class="portal-desc">경력, 개발 원칙, 전체 기술 스택 매트릭스</span>
+            <span class="portal-arrow">보기 →</span>
+          </button>
+          <button type="button" class="portal-card" onclick="window.navigateTo('services')">
+            <span class="portal-num">02</span>
+            <span class="portal-title">작업 분야</span>
+            <span class="portal-desc">앱 · 커뮤니티 · AI · B2B 웹과 자동화</span>
+            <span class="portal-arrow">보기 →</span>
+          </button>
+          <button type="button" class="portal-card" onclick="window.navigateTo('portfolio')">
+            <span class="portal-num">03</span>
+            <span class="portal-title">포트폴리오</span>
+            <span class="portal-desc">실제 프로젝트, 역할, 기술 스택, 링크</span>
+            <span class="portal-arrow">보기 →</span>
+          </button>
+          <button type="button" class="portal-card" onclick="window.navigateTo('estimate')">
+            <span class="portal-num">04</span>
+            <span class="portal-title">견적 · 문의</span>
+            <span class="portal-desc">예상 범위 계산과 1:1 상담 신청</span>
+            <span class="portal-arrow">보기 →</span>
+          </button>
         </div>
       </div>
     </section>
 
     <!-- =========================================================================
-         PAGE VIEW 2: ABOUT (회사소개, 대표 안심향 약력, 4대 원칙 & 고객 케어)
+         VIEW 2 · ABOUT  (profile / principles / care / career / SKILL MATRIX)
          ========================================================================= -->
     <section class="page-view" id="view-about">
       <div class="container section-padding">
-        
-        <!-- Profile Top Block -->
-        <div class="founder-card-wrapper" id="sec-profile">
-          <div class="founder-profile-top">
-            <span class="studio-eyebrow">// FOUNDER &amp; PRODUCT DIRECTOR</span>
-            <h1 class="founder-name">안 심 향 (An Sim-hyang)</h1>
-            <blockquote class="founder-motto">"시작이라도 하면 절반 이상은 간다!"</blockquote>
-            <p class="founder-summary">
-              실무 현장에서 <strong>데이터 수집·정제, 공공데이터 OpenAPI 구축, 대량 업무 자동화 시스템 개발</strong>을 거쳐 
-              현재 <strong>(주)드림테크의 공식 플랫폼 및 클라우드 인프라 운영</strong>과 <strong>모바일 데이팅 앱(Flutter) 및 사주·심리 AI 프로덕트</strong>를 개발·운영하고 있습니다.<br>
-              외주 하도급을 철저히 배제하고, 대표 1인이 직접 고객사의 아이디어를 동작하는 실제 코드로 완벽히 구현합니다.
-            </p>
 
-            <div class="founder-contact-pills">
-              <a href="tel:0502-6827-5011" class="f-pill">대표 직통: 0502-6827-5011</a>
-              <a href="mailto:contact@codeandmood.com" class="f-pill">이메일: contact@codeandmood.com</a>
-              <a href="https://github.com/ansimhyang60" target="_blank" rel="noopener noreferrer" class="f-pill">GitHub: @ansimhyang60</a>
-              <a href="https://jackupnaeyeong.notion.site/Portfolio-12f68a59965081968d3adb2b8a826638?pvs=73" target="_blank" rel="noopener noreferrer" class="f-pill highlight">
-                <span>노션 포트폴리오 원본 열람 &rarr;</span>
-              </a>
-            </div>
+        <!-- Profile -->
+        <div class="founder-block" id="sec-profile">
+          <span class="studio-eyebrow">소개</span>
+          <h1 class="founder-name">안심향</h1>
+          <p class="founder-role-line">풀스택 프로덕트 엔지니어 · 코드앤무드 대표</p>
+          <p class="founder-summary">
+            데이터 수집·정제와 공공데이터 OpenAPI 구축에서 출발해, 지금은 (주)드림테크의 공식 플랫폼과 클라우드 인프라를 운영하고,
+            Flutter 기반 모바일 데이팅 앱과 사주·심리 AI 프로덕트를 개발하고 있습니다.
+            기획자·디자이너·개발자·운영자의 경계 없이, 아이디어를 실제 동작하는 제품으로 끝까지 완성하는 것을 일의 기준으로 삼습니다.
+          </p>
+          <div class="founder-contact-pills">
+            <a href="tel:0502-6827-5011" class="f-pill">0502-6827-5011</a>
+            <a href="mailto:contact@codeandmood.com" class="f-pill">contact@codeandmood.com</a>
+            <a href="https://github.com/ahn-works" target="_blank" rel="noopener noreferrer" class="f-pill">GitHub · ahn-works</a>
+            <a href="https://jackupnaeyeong.notion.site/Portfolio-12f68a59965081968d3adb2b8a826638?pvs=73" target="_blank" rel="noopener noreferrer" class="f-pill f-pill-solid">노션 포트폴리오 원본 →</a>
           </div>
+        </div>
 
-          <!-- Section: 4 Core Principles -->
-          <div class="sub-section-divider" id="sec-principles">
-            <span class="studio-eyebrow">// OPERATIONAL PHILOSOPHY</span>
-            <h2 class="sub-block-title">안심향 대표의 4대 개발 원칙 &amp; 책임 방침</h2>
-            <p class="sub-block-desc">외주 개발의 불신과 소통 부재를 끊어내고 끝까지 책임지는 4가지 철학입니다.</p>
+        <!-- SKILL MATRIX (resume-grade, HR-scannable) -->
+        <div class="about-section" id="sec-skills">
+          <span class="studio-eyebrow">기술 역량</span>
+          <h2 class="about-section-title">기술 스택 매트릭스</h2>
+          <p class="about-section-desc">실제 프로젝트에서 사용하고 운영 중인 기술을 역할별로 정리했습니다.</p>
 
-            <div class="principles-layout-grid">
-              <div class="p-card">
-                <span class="p-card-idx">01</span>
-                <h4>외주 재하청 0% &bull; 대표 전담 책임제</h4>
-                <p>계약만 따내고 실무를 알바나 초급 프리랜서에게 떠넘기지 않습니다. 안심향 대표가 기획부터 아키텍처 설계, 핵심 코드 구현, 스토어 배포까지 전 과정을 직접 검수하고 총괄합니다.</p>
-              </div>
-
-              <div class="p-card">
-                <span class="p-card-idx">02</span>
-                <h4>100% 소스코드 &amp; 인프라 권한 즉시 이관</h4>
-                <p>개발사 종속을 유도하는 락인(Lock-in)을 철저히 배제합니다. 최종 검수 즉시 GitHub 전체 소스코드와 Vercel/AWS 클라우드 콘솔의 최고 관리자 권한을 고객사에 온전히 이관합니다.</p>
-              </div>
-
-              <div class="p-card">
-                <span class="p-card-idx">03</span>
-                <h4>일정 지연 0% &bull; 주간 마일스톤 준수</h4>
-                <p>기능 명세서(SRS)를 사전에 확정하고 주간 단위 스프린트 일정표를 준수합니다. 중간 산출물을 투명하게 공유하여 출시일 지연 리스크를 0%로 통제합니다.</p>
-              </div>
-
-              <div class="p-card">
-                <span class="p-card-idx">04</span>
-                <h4>런칭 후가 진짜 시작 &bull; 평생 기술 파트너십</h4>
-                <p>출시 후 연락이 두절되는 유령 개발사가 아닙니다. 실제 서비스 트래픽 증가에 따른 기능 고도화, OS 업데이트 대응, 365일 긴급 장애 핫픽스를 지속적으로 지원합니다.</p>
+          <div class="skill-matrix">
+            <div class="skill-group">
+              <h3 class="skill-cat">언어</h3>
+              <div class="skill-chips">
+                <span>Dart</span><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Java</span><span>SQL</span>
               </div>
             </div>
-          </div>
 
-          <!-- Section: Client Care System -->
-          <div class="sub-section-divider" id="sec-care">
-            <span class="studio-eyebrow">// CLIENT CARE PROTOCOL</span>
-            <h2 class="sub-block-title">체계적인 고객 관리 &amp; 365일 사후 케어 시스템</h2>
-            <p class="sub-block-desc">프로젝트 착수부터 런칭 이후까지 클라이언트가 오직 비즈니스 성장에만 집중할 수 있도록 케어합니다.</p>
-
-            <div class="care-layout-grid">
-              <div class="care-box">
-                <div class="c-num-circle">01</div>
-                <h4>대표 직통 실시간 전용 소통 채널</h4>
-                <p>영업 사원을 거치지 않고 안심향 대표와 1:1로 직접 소통하는 전용 채널을 개설합니다. 업무 시간 내 평균 30분 이내 빠른 기술 피드백을 원칙으로 합니다.</p>
+            <div class="skill-group">
+              <h3 class="skill-cat">모바일</h3>
+              <div class="skill-chips">
+                <span>Flutter</span><span>Firebase (Auth·Firestore·Storage)</span><span>Cloudflare R2</span><span>네이버 지도 API</span><span>SOLAPI (SMS 인증)</span>
               </div>
+            </div>
 
-              <div class="care-box">
-                <div class="c-num-circle">02</div>
-                <h4>주간 스프린트 리포트 &amp; 데모 빌드</h4>
-                <p>매주 금요일 한 주간의 개발 진행도, 해결된 이슈, 차주 예정 사항을 문서로 공유하며, 중간 테스트 빌드를 배포하여 진행 상황을 직접 확인시켜 드립니다.</p>
+            <div class="skill-group">
+              <h3 class="skill-cat">프론트엔드 · 웹</h3>
+              <div class="skill-chips">
+                <span>Next.js (App Router)</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Radix UI / shadcn</span><span>Tiptap 에디터</span><span>HTML5 · CSS3</span>
               </div>
+            </div>
 
-              <div class="care-box">
-                <div class="c-num-circle">03</div>
-                <h4>24/7 클라우드 장애 감시 &amp; 정기 백업</h4>
-                <p>사이트 및 앱의 무중단 운영을 위해 실시간 상태 헬스체크를 가동하고, 데이터베이스 일일 자동 백업 및 보안 취약점 사전 패치를 체계적으로 수행합니다.</p>
+            <div class="skill-group">
+              <h3 class="skill-cat">백엔드 · API</h3>
+              <div class="skill-chips">
+                <span>Next.js API Routes (서버리스)</span><span>FastAPI</span><span>Firebase Auth</span><span>REST API</span><span>nodemailer</span>
               </div>
+            </div>
 
-              <div class="care-box">
-                <div class="c-num-circle">04</div>
-                <h4>맞춤형 1:1 관리자 가이드 &amp; 매뉴얼</h4>
-                <p>비개발자 클라이언트도 상품 등록, 회원 관리, 결제 통계를 직접 다룰 수 있도록 맞춤형 관리자(CMS) 조작 매뉴얼 및 1:1 교육 세션을 제공합니다.</p>
+            <div class="skill-group">
+              <h3 class="skill-cat">AI · 데이터</h3>
+              <div class="skill-chips">
+                <span>파인튜닝 LLM</span><span>Vector DB</span><span>머신러닝 / 딥러닝 (TensorFlow·Keras)</span><span>공공데이터 OpenAPI</span><span>데이터 수집·정제</span><span>SHP GIS</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-cat">문서 자동화</h3>
+              <div class="skill-chips">
+                <span>pdf-lib · pdfjs-dist (성적서·인증서 PDF)</span><span>xlsx (엑셀 입출력)</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-cat">인프라 · DevOps</h3>
+              <div class="skill-chips">
+                <span>Vercel</span><span>AWS</span><span>Docker</span><span>Git / GitHub</span><span>next-sitemap (SEO)</span><span>ESLint</span>
               </div>
             </div>
           </div>
+        </div>
 
-          <!-- Career & Activities Grid (Directly from Notion Data) -->
-          <div class="founder-timeline-grid" id="sec-timeline">
+        <!-- Principles -->
+        <div class="about-section" id="sec-principles">
+          <span class="studio-eyebrow">일하는 방식</span>
+          <h2 class="about-section-title">네 가지 개발 원칙</h2>
+          <p class="about-section-desc">외주의 불신과 소통 부재를 끊어내기 위해 지키는 기준입니다.</p>
+
+          <div class="principles-grid">
+            <div class="p-card">
+              <span class="p-idx">01</span>
+              <h4>재하청 없는 직접 책임제</h4>
+              <p>계약만 따고 초급 인력에게 넘기지 않습니다. 기획부터 아키텍처, 핵심 코드, 배포까지 직접 수행하고 검수합니다.</p>
+            </div>
+            <div class="p-card">
+              <span class="p-idx">02</span>
+              <h4>소스코드·인프라 전량 이관</h4>
+              <p>개발사 종속을 만들지 않습니다. 최종 검수 후 GitHub 소스코드와 클라우드 콘솔 관리 권한을 고객에게 넘깁니다.</p>
+            </div>
+            <div class="p-card">
+              <span class="p-idx">03</span>
+              <h4>주간 마일스톤 기반 일정 관리</h4>
+              <p>기능 명세를 먼저 확정하고 주 단위로 산출물을 공유합니다. 중간 빌드를 투명하게 확인시켜 지연 리스크를 줄입니다.</p>
+            </div>
+            <div class="p-card">
+              <span class="p-idx">04</span>
+              <h4>런칭 이후가 진짜 시작</h4>
+              <p>출시 후 연락이 끊기지 않습니다. 트래픽 증가 대응, OS 업데이트, 장애 대응을 지속적으로 지원합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Client Care -->
+        <div class="about-section" id="sec-care">
+          <span class="studio-eyebrow">고객 관리</span>
+          <h2 class="about-section-title">프로젝트 전·후 케어 방식</h2>
+          <p class="about-section-desc">착수부터 운영까지, 고객이 비즈니스에만 집중할 수 있도록 돕습니다.</p>
+
+          <div class="care-grid">
+            <div class="care-box">
+              <h4>직통 소통 채널</h4>
+              <p>영업 담당을 거치지 않고 대표와 1:1로 직접 소통합니다. 업무 시간 내 빠른 기술 피드백을 원칙으로 합니다.</p>
+            </div>
+            <div class="care-box">
+              <h4>주간 리포트 &amp; 데모 빌드</h4>
+              <p>한 주간의 진행도, 해결한 이슈, 다음 주 계획을 공유하고 중간 테스트 빌드를 배포해 직접 확인시켜 드립니다.</p>
+            </div>
+            <div class="care-box">
+              <h4>운영 모니터링 &amp; 백업</h4>
+              <p>무중단 운영을 위한 상태 점검과 정기 백업, 보안 패치를 수행합니다.</p>
+            </div>
+            <div class="care-box">
+              <h4>관리자 가이드 &amp; 교육</h4>
+              <p>비개발자도 상품 등록·회원 관리·통계를 직접 다룰 수 있도록 관리자 매뉴얼과 1:1 교육을 제공합니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Career & Education -->
+        <div class="about-section" id="sec-timeline">
+          <span class="studio-eyebrow">경력 · 교육</span>
+          <h2 class="about-section-title">실무 경력과 교육 이수</h2>
+
+          <div class="timeline-grid">
             <div class="timeline-column">
-              <h3 class="col-heading">주요 실무 경력 (Career)</h3>
+              <h3 class="col-heading">경력</h3>
 
               <div class="timeline-item">
-                <span class="t-year">2024.08 ~ 현재</span>
-                <h4>(주)드림테크 (dreamt2004.com)</h4>
-                <p class="t-sub">웹 플랫폼 운영 &amp; 200+ 거래처 메일 발송 자동화</p>
+                <span class="t-year">2024.08 — 현재</span>
+                <h4>(주)드림테크 · dreamt2004.com</h4>
+                <p class="t-sub">웹 플랫폼 구축·운영 · 200+ 거래처 메일/성적서 자동화</p>
                 <ul class="t-list">
-                  <li><strong>200개 이상 거래처 대상</strong> 교정 성적서·보고서 자동 생성 및 대량 이메일 발송 자동화 시스템 구축</li>
-                  <li>공식 B2B 웹사이트 퍼블리싱 및 Vercel 클라우드 인프라 무중단 운영</li>
-                  <li>산업용 계측기·KOLAS 공인 교정 상세페이지 구글/네이버 검색 1위 SEO 달성</li>
+                  <li>Next.js·Firebase 기반 공식 플랫폼과 관리자 CMS 단독 설계·개발</li>
+                  <li>200개 이상 거래처 대상 성적서·보고서 PDF 자동 생성 및 메일 발송 자동화</li>
+                  <li>구조화 마크업·next-sitemap 기반 SEO, Vercel 인프라 무중단 운영</li>
                 </ul>
               </div>
 
               <div class="timeline-item">
-                <span class="t-year">2024.04 ~ 2024.08</span>
+                <span class="t-year">2024.04 — 2024.08</span>
                 <h4>코딩하루</h4>
-                <p class="t-sub">프로그래밍 교육 및 프로젝트 멘토</p>
+                <p class="t-sub">프로그래밍 교육 · 프로젝트 멘토</p>
                 <ul class="t-list">
-                  <li>초·중·고 Python 프로그래밍 교육 및 프로젝트 실습 지도</li>
-                  <li>알고리즘 대회 및 개발 프로젝트 멘토링 수행</li>
+                  <li>초·중·고 Python 교육 및 프로젝트 실습 지도</li>
+                  <li>알고리즘·개발 프로젝트 멘토링</li>
                 </ul>
               </div>
 
               <div class="timeline-item">
-                <span class="t-year">2022.06 ~ 2022.12</span>
-                <h4>더원테크 (theonetech)</h4>
-                <p class="t-sub">Data Collection, Cleansing &amp; OpenAPI 구축</p>
+                <span class="t-year">2022.06 — 2022.12</span>
+                <h4>더원테크</h4>
+                <p class="t-sub">데이터 수집·정제 · 공공데이터 OpenAPI 구축</p>
                 <ul class="t-list">
-                  <li>동대문구 상권 로드뷰 데이터 구축 (더원테크 및 아이빌리솔루션 합작)</li>
-                  <li>양천구청 가상현실 힐링 문화여가시설 개방데이터 정제 및 OpenAPI 구축</li>
-                  <li>공간정보 SHP 데이터 가공 및 공공데이터포털(data.go.kr) 연동</li>
+                  <li>동대문구 상권 로드뷰 데이터 구축 (아이빌리솔루션 합작)</li>
+                  <li>양천구청 문화여가시설 개방데이터 정제 및 OpenAPI 구축</li>
+                  <li>공간정보 SHP 데이터 가공 및 공공데이터포털 연동</li>
                 </ul>
               </div>
             </div>
 
             <div class="timeline-column">
-              <h3 class="col-heading">교육 이수 &amp; 전문 기술 역량</h3>
+              <h3 class="col-heading">교육</h3>
 
               <div class="timeline-item">
-                <span class="t-year">2021.12 ~ 2022.06</span>
+                <span class="t-year">2021.12 — 2022.06</span>
                 <h4>서울시 청년취업사관학교 새싹 (SeSAC)</h4>
-                <p class="t-sub">AI / 머신러닝 &amp; 빅데이터 풀스택 과정 수료 (영등포 7기)</p>
+                <p class="t-sub">AI·머신러닝 &amp; 빅데이터 풀스택 과정 (영등포)</p>
                 <ul class="t-list">
-                  <li>Python, Linux, SQL, AWS 클라우드 인프라 실무</li>
-                  <li>머신러닝/딥러닝(TensorFlow, Keras), 대화형 챗봇, 감성 분석 프로젝트</li>
+                  <li>Python, Linux, SQL, AWS 클라우드 실무</li>
+                  <li>머신러닝·딥러닝(TensorFlow·Keras), 챗봇, 감성 분석 프로젝트</li>
                 </ul>
               </div>
 
               <div class="timeline-item">
                 <span class="t-year">2020.07</span>
                 <h4>한국컴퓨팅산업협회</h4>
-                <p class="t-sub">딥러닝 기반 데이터 처리 및 RNN 이미지 분석 과정</p>
-              </div>
-
-              <div class="timeline-item">
-                <h4 style="margin-bottom: 12px;">보유 기술 스택 (Tech Stack)</h4>
-                <div class="tech-pills-cloud">
-                  <span>Flutter</span>
-                  <span>Dart</span>
-                  <span>Python</span>
-                  <span>FastAPI</span>
-                  <span>JavaScript</span>
-                  <span>HTML5 / CSS3</span>
-                  <span>Java / Spring Boot</span>
-                  <span>MySQL / SQL</span>
-                  <span>AWS / Vercel</span>
-                  <span>Docker</span>
-                  <span>OpenAPI</span>
-                  <span>200+ Mail Automation</span>
-                </div>
+                <p class="t-sub">딥러닝 기반 데이터 처리 · RNN 이미지 분석 과정</p>
               </div>
             </div>
           </div>
-
         </div>
 
-        <!-- View Bottom Flow Strip -->
-        <div class="view-bottom-flow-strip">
-          <span class="flow-caption">// NEXT STEP: CORE SERVICES</span>
-          <button type="button" class="flow-btn-next" onclick="window.navigateTo('services')">
-            다음: 4대 핵심 사업영역 보러가기 &rarr;
-          </button>
+        <div class="view-flow-strip">
+          <button type="button" class="flow-btn-next" onclick="window.navigateTo('services')">다음 · 작업 분야 보기 →</button>
         </div>
-
       </div>
     </section>
 
     <!-- =========================================================================
-         PAGE VIEW 3: SERVICES (4대 핵심 사업영역 상세 스펙)
+         VIEW 3 · SERVICES
          ========================================================================= -->
     <section class="page-view" id="view-services">
       <div class="container section-padding">
         <div class="section-title-wrap">
-          <span class="studio-eyebrow">// CORE CAPABILITIES</span>
-          <h1 class="page-main-title">사업 영역</h1>
-          <p class="page-main-desc">아이디어 기획부터 스토어 심사 통과와 인프라 운영, 업무 자동화까지 올인원으로 제공합니다.</p>
+          <span class="studio-eyebrow">작업 분야</span>
+          <h1 class="page-main-title">네 가지 작업 분야</h1>
+          <p class="page-main-desc">기획과 디자인부터 개발, 배포, 운영, 업무 자동화까지 한 흐름으로 제공합니다.</p>
         </div>
 
-        <div class="capabilities-grid-page">
-          <!-- Service 01: 소개팅 & 데이팅 앱 -->
-          <article class="service-detail-card" id="sec-srv-dating">
-            <div class="sdc-header">
-              <span class="sdc-num">01</span>
-              <div>
-                <span class="sdc-kicker">MOBILE CROSS-PLATFORM</span>
-                <h2>소개팅 &amp; 소셜 데이팅 모바일 앱 개발</h2>
-              </div>
-            </div>
-            <p class="sdc-desc">
-              단순 프로필 나열을 벗어나, 취향·가치관·보이스 및 사주 궁합 알고리즘을 융합한 차세대 소셜 매칭 프로덕트를 제작합니다.
-            </p>
-            <ul class="clean-bullet-list">
-              <li><strong>PASS 실명 본인인증:</strong> 통신 3사 실명 인증 연동으로 악성 허위 계정 및 부정 가입 원천 차단</li>
-              <li><strong>AI 얼굴 진위 판별:</strong> 딥페이크 및 도용 사진을 감지하여 안전하고 신뢰할 수 있는 매칭 환경 구축</li>
-              <li><strong>인앱결제(IAP) &amp; 정기구독:</strong> Apple App Store 및 Google Play Store 인앱결제 파이프라인 완벽 탑재</li>
-              <li><strong>스토어 심사 전담 대응:</strong> 데이팅 앱 특유의 까다로운 가이드라인을 사전 대응하여 1차 심사 통과 보증</li>
+        <div class="services-grid">
+          <article class="service-card" id="sec-srv-dating">
+            <div class="sdc-head"><span class="sdc-num">01</span><h2>소개팅 · 소셜 데이팅 앱</h2></div>
+            <p class="sdc-desc">단순 프로필 나열을 넘어, 취향과 위치 기반 추천을 결합한 모바일 매칭 프로덕트를 만듭니다.</p>
+            <ul class="clean-list">
+              <li><strong>크로스플랫폼:</strong> Flutter 단일 코드베이스로 iOS·Android·Web 동시 대응</li>
+              <li><strong>본인인증:</strong> SMS 인증 연동으로 허위 계정·부정 가입 차단</li>
+              <li><strong>실시간 매칭·채팅:</strong> Firestore 기반 실시간 데이터 모델과 위치 매칭</li>
+              <li><strong>미디어 파이프라인:</strong> 이미지 업로드·저장을 위한 스토리지 연동</li>
             </ul>
-            <div class="sdc-tech-row">
-              <span>Flutter 3</span><span>Dart</span><span>Firebase</span><span>In-App Purchase</span><span>App Store QA</span>
-            </div>
+            <div class="sdc-stack"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>SOLAPI</span><span>Cloudflare R2</span></div>
           </article>
 
-          <!-- Service 02: 취향 살롱 & 소모임 플랫폼 -->
-          <article class="service-detail-card" id="sec-srv-community">
-            <div class="sdc-header">
-              <span class="sdc-num">02</span>
-              <div>
-                <span class="sdc-kicker">COMMUNITY &amp; TICKETING</span>
-                <h2>취향 살롱 &amp; 소모임 커뮤니티 플랫폼</h2>
-              </div>
-            </div>
-            <p class="sdc-desc">
-              호스트 중심의 유료 소모임 개설, 오프라인 티켓팅, 하이퍼로컬 위치 기반 모임 탐색 및 실시간 단체 채팅 시스템을 구축합니다.
-            </p>
-            <ul class="clean-bullet-list">
-              <li><strong>호스트 승인제 티켓팅:</strong> 신청자 심사 승인, 노쇼 방지 보증금 에스크로 결제 및 자동 환불 로직</li>
-              <li><strong>위치 기반 모임 탐색:</strong> GPS 좌표 기반 유저 반경 5km~10km 이내 모임 실시간 거리순 정렬 필터링</li>
-              <li><strong>PG사 자동 정산 시스템:</strong> 모임 완료 시 호스트 수수료를 자동 차감하고 계좌로 지급하는 정산 파이프라인</li>
-              <li><strong>실시간 그룹 채팅:</strong> WebSocket 기반 모임 멤버 전용 단체 채팅 및 사진/일정 공유 피드</li>
+          <article class="service-card" id="sec-srv-community">
+            <div class="sdc-head"><span class="sdc-num">02</span><h2>취향 살롱 · 소모임 커뮤니티</h2></div>
+            <p class="sdc-desc">호스트 중심의 모임 개설, 티켓팅, 위치 기반 탐색, 실시간 단체 채팅을 구축합니다.</p>
+            <ul class="clean-list">
+              <li><strong>호스트 승인제:</strong> 신청자 승인과 노쇼 방지 보증금·환불 로직</li>
+              <li><strong>위치 기반 탐색:</strong> GPS 좌표 기반 반경 내 모임 거리순 정렬</li>
+              <li><strong>자동 정산:</strong> 모임 완료 시 수수료 차감·지급 정산 흐름</li>
+              <li><strong>실시간 채팅:</strong> 모임 멤버 전용 단체 채팅과 사진·일정 공유</li>
             </ul>
-            <div class="sdc-tech-row">
-              <span>Hyperlocal GPS</span><span>Payment Gateway</span><span>WebSockets</span><span>Community Admin</span>
-            </div>
+            <div class="sdc-stack"><span>위치 기반 탐색</span><span>결제 연동</span><span>실시간 채팅</span><span>커뮤니티 관리</span></div>
           </article>
 
-          <!-- Service 03: 사주·심리 AI 모델 -->
-          <article class="service-detail-card" id="sec-srv-ai">
-            <div class="sdc-header">
-              <span class="sdc-num">03</span>
-              <div>
-                <span class="sdc-kicker">ALGORITHM &amp; LLM</span>
-                <h2>사주·심리 AI 모델 &amp; 추천 API 엔진</h2>
-              </div>
-            </div>
-            <p class="sdc-desc">
-              전통 만세력 오행 데이터 알고리즘과 LLM 자연어 처리를 결합한 지능형 궁합 추천 API 및 개인 맞춤형 성향 분석 솔루션입니다.
-            </p>
-            <ul class="clean-bullet-list">
-              <li><strong>정밀 만세력 오행 연산:</strong> 생년월일시 기반 사주 8글자 원국 및 십신/오행(목화토금수) 분포 실시간 계산</li>
-              <li><strong>1:1 대화형 심리 분석:</strong> 도메인 파인튜닝된 LLM 기반 개인 맞춤형 고민 상담 및 라이프스타일 코칭</li>
-              <li><strong>소셜 궁합 스코어링:</strong> 데이팅 유저 간 상호 시너지 지수를 1초 이내 산출하는 초경량 RESTful API</li>
-              <li><strong>다양한 서비스 즉시 임베딩:</strong> JSON API 형태로 기존 웹 또는 모바일 앱에 코드 몇 줄로 즉시 연동</li>
+          <article class="service-card" id="sec-srv-ai">
+            <div class="sdc-head"><span class="sdc-num">03</span><h2>사주 · 심리 AI 모델</h2></div>
+            <p class="sdc-desc">만세력 오행 데이터와 LLM 자연어 처리를 결합한 추천·분석 API를 연구·개발하고 있습니다. <em>(일부 기능 개발·고도화 진행 중)</em></p>
+            <ul class="clean-list">
+              <li><strong>만세력 연산:</strong> 생년월일시 기반 오행·십신 분포 계산</li>
+              <li><strong>대화형 분석:</strong> 도메인 파인튜닝 LLM 기반 성향·상담 분석</li>
+              <li><strong>궁합 스코어링:</strong> 유저 간 시너지 지수를 산출하는 경량 API</li>
+              <li><strong>임베딩 연동:</strong> JSON API로 기존 웹·앱에 간편 연동</li>
             </ul>
-            <div class="sdc-tech-row">
-              <span>Python FastAPI</span><span>Fine-tuned LLM</span><span>Vector DB</span><span>RESTful API</span>
-            </div>
+            <div class="sdc-stack"><span>Python</span><span>FastAPI</span><span>파인튜닝 LLM</span><span>Vector DB</span></div>
           </article>
 
-          <!-- Service 04: B2B 기업 웹 & 200+ 메일 자동화 -->
-          <article class="service-detail-card highlight-b2b" id="sec-srv-b2b">
-            <div class="sdc-header">
-              <span class="sdc-num text-laser">04</span>
-              <div>
-                <span class="sdc-kicker text-laser">ENTERPRISE INFRA &amp; AUTOMATION</span>
-                <h2>B2B 기업 웹 &amp; 메일발송 자동화 (200+ 거래처 가능)</h2>
-              </div>
-            </div>
-            <p class="sdc-desc">
-              (주)드림테크 등 산업체·제조·IT 기업 공식 플랫폼 구축과 <strong>200개 이상 거래처 대상 성적서/보고서 자동 생성 &amp; 대량 이메일 발송 자동화</strong>를 완벽히 책임집니다.
-            </p>
-            <ul class="clean-bullet-list">
-              <li><strong>구글 &amp; 네이버 1위 상단 노출 SEO:</strong> (주)드림테크 실제 입증된 검색 키워드 선점 및 Schema.org 구조화 마크업</li>
-              <li><strong>200개+ 거래처 대용량 메일 발송 자동화:</strong> 맞춤형 PDF 성적서 자동 일괄 생성 및 SMTP/SendGrid 분산 발송 파이프라인</li>
-              <li><strong>웹 코어 바이탈(CWV) 0.5초대:</strong> Vercel/Cloudflare CDN 엣지 캐싱 기반 초고속 응답</li>
-              <li><strong>24/7 클라우드 무중단 헬스체크:</strong> 일일 데이터베이스 자동 백업 및 보안 패치 무상 지원</li>
+          <article class="service-card service-card-dark" id="sec-srv-b2b">
+            <div class="sdc-head"><span class="sdc-num light">04</span><h2>B2B 기업 웹 &amp; 업무 자동화</h2></div>
+            <p class="sdc-desc">기업 공식 플랫폼과 관리자 시스템을 구축하고, 200+ 거래처 대상 성적서·보고서 자동 생성과 메일 발송을 자동화합니다.</p>
+            <ul class="clean-list">
+              <li><strong>SEO 상위 노출:</strong> 구조화 마크업·사이트맵 기반으로 구글·네이버 상단 노출 운영</li>
+              <li><strong>문서 자동화:</strong> pdf-lib·xlsx로 성적서/보고서 PDF 자동 생성, nodemailer로 대량 발송</li>
+              <li><strong>관리자 CMS:</strong> 제품·카탈로그·배너·팝업을 비개발자가 직접 관리</li>
+              <li><strong>무중단 운영:</strong> Vercel 기반 배포와 정기 백업·모니터링</li>
             </ul>
-            <div class="sdc-tech-row">
-              <span class="laser-chip">200+ 거래처 메일 자동화</span><span>SEO 1위</span><span>Vercel Serverless</span><span>CMS Admin</span>
-            </div>
+            <div class="sdc-stack"><span>Next.js</span><span>Firebase</span><span>nodemailer</span><span>pdf-lib</span><span>Vercel</span></div>
           </article>
         </div>
 
-        <!-- View Bottom Flow Strip -->
-        <div class="view-bottom-flow-strip">
-          <span class="flow-caption">// NEXT STEP: VERIFIED PORTFOLIO</span>
-          <button type="button" class="flow-btn-next" onclick="window.navigateTo('portfolio')">
-            다음: 실제 포트폴리오 갤러리 보러가기 &rarr;
-          </button>
+        <div class="view-flow-strip">
+          <button type="button" class="flow-btn-next" onclick="window.navigateTo('portfolio')">다음 · 포트폴리오 보기 →</button>
         </div>
-
       </div>
     </section>
 
     <!-- =========================================================================
-         PAGE VIEW 4: PORTFOLIO (실제 노션 + 깃허브 + 드림테크 실사례 포트폴리오)
+         VIEW 4 · PORTFOLIO
          ========================================================================= -->
     <section class="page-view" id="view-portfolio">
       <div class="container section-padding">
         <div class="section-top-row">
           <div>
-            <span class="studio-eyebrow">// VERIFIED WORKS</span>
-            <h1 class="page-main-title">실제 프로젝트 포트폴리오</h1>
-            <p class="page-main-desc">안심향 대표가 직접 설계·개발하고 실제 서비스 중인 핵심 프로젝트를 소개합니다.</p>
+            <span class="studio-eyebrow">포트폴리오</span>
+            <h1 class="page-main-title">실제 프로젝트</h1>
+            <p class="page-main-desc">직접 설계·개발하고 운영 중인 프로젝트입니다. 역할과 핵심 기여, 기술 스택을 함께 정리했습니다.</p>
           </div>
           <div class="works-filter-pills" id="worksFilterPills">
-            <button type="button" class="filter-pill active" data-filter="all">All (04)</button>
-            <button type="button" class="filter-pill" data-filter="mobile">Mobile App</button>
-            <button type="button" class="filter-pill" data-filter="b2b">B2B Web &amp; 메일자동화</button>
-            <button type="button" class="filter-pill" data-filter="ai">AI &amp; Data</button>
+            <button type="button" class="filter-pill active" data-filter="all">전체</button>
+            <button type="button" class="filter-pill" data-filter="mobile">모바일 앱</button>
+            <button type="button" class="filter-pill" data-filter="b2b">B2B 웹·자동화</button>
+            <button type="button" class="filter-pill" data-filter="ai">AI·데이터</button>
           </div>
         </div>
 
-        <div class="showcase-grid">
+        <div class="portfolio-grid">
 
-          <!-- PROJECT 01: datating_test -->
-          <article class="showcase-card flagship-card" data-category="mobile">
-            <div class="card-content">
-              <div class="card-meta">
-                <span class="meta-badge accent-blue">MOBILE SOCIAL APP</span>
-                <span class="meta-tag">안심향 대표 직접 기획 &amp; 개발</span>
-              </div>
-              <h3 class="card-title">모바일 소개팅 &amp; 데이팅 앱 (datating_test)</h3>
-              <p class="card-description">
-                위치 기반 유저 매칭 알고리즘과 부드러운 카드 스와이프 인터랙션을 적용한 크로스플랫폼 모바일 데이팅 프로덕트입니다.
-                PASS 본인확인 모듈 연동, AI 기반 프로필 사진 진위 판별, 실시간 매칭 채팅, 인앱결제(IAP) 구독 시스템을 안정적으로 구축했습니다.
-              </p>
-
-              <div class="card-tags-list">
-                <span class="tech-chip">Flutter 3</span>
-                <span class="tech-chip">Dart</span>
-                <span class="tech-chip">Social Discovery</span>
-                <span class="tech-chip">Swipe Cards</span>
-                <span class="tech-chip">In-App Purchase</span>
-                <span class="tech-chip">Store QA</span>
-              </div>
-
-              <div class="card-action-row">
-                <a href="https://github.com/ahn-works/datating_test" target="_blank" rel="noopener noreferrer" class="btn-card-action">
-                  <span>GitHub 소스코드 ↗</span>
-                </a>
-                <a href="https://ahn-works.github.io/datating_test/" target="_blank" rel="noopener noreferrer" class="btn-card-action primary">
-                  <span>웹 라이브 데모 실행 ↗</span>
-                </a>
-              </div>
+          <!-- P1 datating -->
+          <article class="showcase-card work-card" data-category="mobile">
+            <div class="work-card-head">
+              <span class="work-cat cat-mobile">모바일 소셜 앱</span>
+              <span class="work-role">기획 · 개발 · 운영 단독</span>
             </div>
-
-            <div class="card-visual">
-              <div class="phone-frame">
-                <div class="phone-screen">
-                  <div class="screen-top-bar">
-                    <span class="screen-brand">DATATING</span>
-                    <span class="tel-pulse-dot"></span>
-                  </div>
-                  <div class="dating-card-preview">
-                    <div class="dcard-img-placeholder">
-                      <div class="dcard-badge-vip">NEW PROFILE</div>
-                      <div class="dcard-match-score">98% MATCH</div>
-                    </div>
-                    <div class="dcard-info">
-                      <div class="dcard-name-row">
-                        <strong class="dcard-name">서은우, 27</strong>
-                        <span class="dcard-verify-check">✓ 인증</span>
-                      </div>
-                      <p class="dcard-tags">#디자인스타트업 #성수동 #주말러닝</p>
-                      <div class="dcard-buttons">
-                        <button type="button" class="d-btn pass" aria-label="패스">&times;</button>
-                        <button type="button" class="d-btn super" aria-label="슈퍼라이크">&starf;</button>
-                        <button type="button" class="d-btn like" aria-label="좋아요">&hearts;</button>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+            <h3 class="work-title">소개팅·데이팅 매칭 앱 (datating_test)</h3>
+            <p class="work-desc">
+              위치 기반 추천과 카드형 탐색, 실시간 채팅을 갖춘 크로스플랫폼 데이팅 앱.
+              SMS 본인인증과 이미지 업로드·저장 파이프라인까지 직접 구현했습니다.
+            </p>
+            <ul class="work-contrib">
+              <li>Flutter 단일 코드베이스 · Firestore 실시간 데이터 모델 설계</li>
+              <li>네이버 지도 API 위치 매칭 · SOLAPI SMS 인증 · Cloudflare R2 스토리지</li>
+            </ul>
+            <div class="work-stack"><span>Flutter</span><span>Dart</span><span>Firebase</span><span>Cloudflare R2</span><span>네이버 지도 API</span><span>SOLAPI</span></div>
+            <div class="work-links">
+              <a href="https://github.com/ahn-works/datating_test" target="_blank" rel="noopener noreferrer" class="btn-card-action">GitHub ↗</a>
+              <a href="https://ahn-works.github.io/datating_test/" target="_blank" rel="noopener noreferrer" class="btn-card-action primary">웹 데모 ↗</a>
             </div>
           </article>
 
-          <!-- PROJECT 02: (주)드림테크 B2B Enterprise Web & SEO #1 (dreamt2004.com) -->
-          <article class="showcase-card flagship-card flagship-card-dark" data-category="b2b">
-            <div class="card-content">
-              <div class="card-meta">
-                <span class="meta-badge accent-laser">INDUSTRIAL B2B &bull; VERCEL INFRA</span>
-                <span class="meta-tag verified-seo-glow">★ 구글 &amp; 네이버 검색 1위 노출 입증</span>
-              </div>
-              <h3 class="card-title text-white">(주)드림테크 공식 B2B 플랫폼 &amp; 200+ 메일 자동화</h3>
-              <p class="card-description text-slate">
-                산업용 계측기 및 KOLAS 공인 교정 전문 기업 (주)드림테크의 공식 웹사이트를 제작하고 Vercel 클라우드 인프라를 무중단 운영 관리하고 있습니다.
-                시맨틱 HTML5 마크업과 Schema.org 구조화 데이터(JSON-LD), 검색 트렌드 키워드 선점을 통해 
-                <strong class="text-white">구글 및 네이버 검색창 상단 1페이지 1위 랭크</strong>를 달성했으며,
-                <strong class="text-laser">200개 이상 거래처 대상 교정 성적서·보고서 자동 생성 및 대용량 메일 발송 파이프라인</strong>을 완벽히 구축하여 수기 업무를 100% 자동화했습니다.
-              </p>
-
-              <!-- Nexmora-Style Technical Telemetry Strip -->
-              <div class="telemetry-grid-dark">
-                <div class="telemetry-item">
-                  <span class="t-kicker">// GOOGLE SERP</span>
-                  <span class="t-val-laser">1위 상단 노출</span>
-                  <span class="t-sub">산업용 계측기·교정 선점</span>
-                </div>
-                <div class="telemetry-item">
-                  <span class="t-kicker">// AUTO MAILER</span>
-                  <span class="t-val-laser">200+ 거래처</span>
-                  <span class="t-sub">성적서/보고서 일괄 발송</span>
-                </div>
-                <div class="telemetry-item">
-                  <span class="t-kicker">// EDGE LATENCY</span>
-                  <span class="t-val-laser">0.42s</span>
-                  <span class="t-sub">웹 코어 바이탈 Grade A+</span>
-                </div>
-                <div class="telemetry-item">
-                  <span class="t-kicker">// AVAILABILITY</span>
-                  <span class="t-val-laser">99.99%</span>
-                  <span class="t-sub">Cloudflare 무중단 운영</span>
-                </div>
-              </div>
-
-              <div class="card-tags-list dark-tags">
-                <span class="tech-chip-dark laser-border">★ 200+ 거래처 메일 자동화</span>
-                <span class="tech-chip-dark">Vercel Serverless</span>
-                <span class="tech-chip-dark">SEO 1위 선점</span>
-                <span class="tech-chip-dark">Schema.org JSON-LD</span>
-                <span class="tech-chip-dark">KOLAS 교정기관</span>
-                <span class="tech-chip-dark">24/7 SLA</span>
-              </div>
-
-              <div class="card-action-row">
-                <a href="https://dreamt2004.com/" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-laser">
-                  <span>dreamt2004.com 공식 사이트 방문 ↗</span>
-                </a>
-              </div>
+          <!-- P2 dreamtech (REAL stack) -->
+          <article class="showcase-card work-card work-card-dark" data-category="b2b">
+            <div class="work-card-head">
+              <span class="work-cat cat-b2b">B2B 웹 · 업무 자동화</span>
+              <span class="work-role dark">단독 설계 · 개발 · 운영</span>
             </div>
-
-            <div class="card-visual">
-              <div class="desktop-mockup-dark">
-                <div class="mockup-header-dark">
-                  <div class="console-indicator">
-                    <span class="con-dot"></span>
-                    <span class="con-title">SYSTEM CONSOLE // DREAMT-B2B</span>
-                  </div>
-                  <span class="browser-address-dark">https://dreamt2004.com</span>
-                  <span class="ssl-badge-laser">SSL ACTIVE</span>
-                </div>
-                <div class="mockup-body-dark">
-                  <div class="dt-badge-header">
-                    <span class="dt-tag-mono">KOLAS CALIBRATION &bull; GAS DETECTION</span>
-                    <span class="dt-status-pill">ONLINE</span>
-                  </div>
-                  <h4 class="dt-title-dark">신뢰할 수 있는 정밀 측정의 기준, (주)드림테크</h4>
-                  <div class="dt-stats-row">
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">SEARCH RANK</span>
-                      <strong class="sb-val">#1 TOP</strong>
-                    </div>
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">AUTO MAILER</span>
-                      <strong class="sb-val">200+ B2B</strong>
-                    </div>
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">INFRASTRUCTURE</span>
-                      <strong class="sb-val">VERCEL EDGE</strong>
-                    </div>
-                    <div class="dt-stat-box">
-                      <span class="sb-lbl">AVAILABILITY</span>
-                      <strong class="sb-val">99.99%</strong>
-                    </div>
-                  </div>
-                  <div class="dt-bottom-strip">
-                    <p class="dt-pulse-text">&bull; 200+ 거래처 교정성적서·보고서 자동 생성 및 메일 일괄 발송 파이프라인 가동 중</p>
-                  </div>
-                </div>
-              </div>
+            <h3 class="work-title">(주)드림테크 공식 플랫폼 &amp; 200+ 거래처 자동화</h3>
+            <p class="work-desc">
+              산업용 계측기·KOLAS 교정 기업의 공식 웹 플랫폼과 관리자 CMS를 구축·운영합니다.
+              제품·카탈로그·뉴스·견적을 비개발자가 직접 관리하고, 200+ 거래처 성적서·보고서를 자동 생성해 메일로 발송합니다.
+            </p>
+            <ul class="work-contrib">
+              <li>Next.js App Router 공식 사이트 + 관리자 CMS(스마트 임포트·실시간 미리보기) 설계</li>
+              <li>nodemailer·pdf-lib·xlsx로 성적서/보고서 자동 생성 및 대량 메일 발송</li>
+              <li>next-sitemap·구조화 마크업 SEO, Firebase Firestore·Vercel 무중단 운영</li>
+            </ul>
+            <div class="work-stack dark-stack">
+              <span class="stack-lead">Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Tailwind</span><span>Firebase</span><span>nodemailer</span><span>pdf-lib</span><span>xlsx</span><span>Vercel</span>
+            </div>
+            <div class="work-links">
+              <a href="https://dreamt2004.com/" target="_blank" rel="noopener noreferrer" class="btn-card-action btn-on-dark">dreamt2004.com ↗</a>
             </div>
           </article>
 
-          <!-- PROJECT 03: 사주·심리 AI 모델 -->
-          <article class="showcase-card compact-card" data-category="ai">
-            <div class="card-content">
-              <div class="card-meta">
-                <span class="meta-badge accent-purple">AI &amp; BIGDATA</span>
-                <span class="meta-tag">알고리즘 엔진</span>
-              </div>
-              <h3 class="card-title">사주·심리 AI 모델 &amp; 맞춤형 추천 API</h3>
-              <p class="card-description">
-                만세력 오행 데이터 알고리즘과 LLM 자연어 처리를 결합하여 유저의 성향을 정밀 분석하고, 데이팅·모임 매칭 시 상호 시너지 점수를 산출하는 고성능 백엔드 추천 API 엔진입니다.
-              </p>
-              <div class="card-tags-list">
-                <span class="tech-chip">Python FastAPI</span>
-                <span class="tech-chip">Fine-tuned LLM</span>
-                <span class="tech-chip">Vector DB</span>
-                <span class="tech-chip">오행 만세력</span>
-              </div>
+          <!-- P3 AI -->
+          <article class="showcase-card work-card compact" data-category="ai">
+            <div class="work-card-head">
+              <span class="work-cat cat-ai">AI · 알고리즘</span>
+              <span class="work-role">연구 · 개발</span>
             </div>
+            <h3 class="work-title">사주·심리 AI 추천 API</h3>
+            <p class="work-desc">
+              만세력 오행 알고리즘과 파인튜닝 LLM을 결합해 성향을 분석하고 매칭 시너지 점수를 산출하는 추천 API 엔진입니다. <em>(고도화 진행 중)</em>
+            </p>
+            <div class="work-stack"><span>Python</span><span>FastAPI</span><span>파인튜닝 LLM</span><span>Vector DB</span></div>
           </article>
 
-          <!-- PROJECT 04: 공공데이터 OpenAPI & 공간정보 플랫폼 -->
-          <article class="showcase-card compact-card" data-category="ai">
-            <div class="card-content">
-              <div class="card-meta">
-                <span class="meta-badge accent-amber">DATA CLEANSING &amp; OPENAPI</span>
-                <span class="meta-tag">더원테크 실적</span>
-              </div>
-              <h3 class="card-title">공공데이터 개방 OpenAPI &amp; 공간정보 플랫폼</h3>
-              <p class="card-description">
-                동대문구 상권 로드뷰 데이터 구축 및 양천구청 가상현실 힐링 문화여가시설 개방데이터를 정제하여 공공데이터포털(data.go.kr) 표준 규격에 맞춘 고가용성 OpenAPI 시스템을 개발했습니다.
-              </p>
-              <div class="card-tags-list">
-                <span class="tech-chip">SHP GIS 데이터</span>
-                <span class="tech-chip">Data Cleansing</span>
-                <span class="tech-chip">OpenAPI</span>
-                <span class="tech-chip">data.go.kr</span>
-              </div>
+          <!-- P4 OpenAPI -->
+          <article class="showcase-card work-card compact" data-category="ai">
+            <div class="work-card-head">
+              <span class="work-cat cat-ai">데이터 엔지니어링</span>
+              <span class="work-role">더원테크 실적</span>
             </div>
+            <h3 class="work-title">공공데이터 OpenAPI · 공간정보 플랫폼</h3>
+            <p class="work-desc">
+              동대문구 상권 로드뷰 데이터 구축과 양천구청 문화여가시설 개방데이터 정제를 수행하고, 공공데이터포털 규격에 맞춘 OpenAPI를 개발했습니다.
+            </p>
+            <div class="work-stack"><span>Python</span><span>SHP GIS</span><span>데이터 정제</span><span>OpenAPI</span><span>data.go.kr</span></div>
           </article>
 
         </div>
 
-        <!-- View Bottom Flow Strip -->
-        <div class="view-bottom-flow-strip">
-          <span class="flow-caption">// NEXT STEP: REAL-TIME ESTIMATE</span>
-          <button type="button" class="flow-btn-next" onclick="window.navigateTo('estimate')">
-            다음: 실시간 견적 시뮬레이터 실행하기 &rarr;
-          </button>
+        <div class="view-flow-strip">
+          <button type="button" class="flow-btn-next" onclick="window.navigateTo('estimate')">다음 · 견적·문의 →</button>
         </div>
-
       </div>
     </section>
 
     <!-- =========================================================================
-         PAGE VIEW 5: ESTIMATE (실시간 견적 시뮬레이터 & 1:1 상담 신청)
+         VIEW 5 · ESTIMATE
          ========================================================================= -->
     <section class="page-view" id="view-estimate">
       <div class="container section-padding">
         <div class="section-title-wrap">
-          <span class="studio-eyebrow">// REAL-TIME ESTIMATE ENGINE</span>
-          <h1 class="page-main-title">투명한 견적 시뮬레이터 &amp; 프로젝트 의뢰</h1>
-          <p class="page-main-desc">원하시는 요구사항을 선택하시면 예상 기간과 기준 견적을 즉시 확인하실 수 있습니다.</p>
+          <span class="studio-eyebrow">견적 · 문의</span>
+          <h1 class="page-main-title">예상 견적 시뮬레이터</h1>
+          <p class="page-main-desc">요구사항을 선택하면 예상 기간과 기준 견적을 확인할 수 있습니다. 아래 금액은 참고용 예시이며, 상세 명세 협의 후 확정됩니다.</p>
         </div>
 
-        <div class="estimate-simulator-card">
+        <div class="estimate-card">
           <form id="estimateForm" class="estimate-form-grid">
             <div class="est-left-panel">
-              
-              <!-- Project Category -->
+
               <div class="est-step-group">
-                <label class="est-group-label">1. 프로젝트 분야 선택</label>
+                <label class="est-group-label">1 · 프로젝트 분야</label>
                 <div class="radio-card-grid">
                   <label class="radio-card">
                     <input type="radio" name="pType" value="dating" checked>
-                    <div class="rc-box">
-                      <strong>소개팅·데이팅 앱</strong>
-                      <span>Flutter 크로스플랫폼, 매칭 &amp; 결제</span>
-                    </div>
+                    <div class="rc-box"><strong>소개팅·데이팅 앱</strong><span>Flutter 크로스플랫폼, 매칭·결제</span></div>
                   </label>
-
                   <label class="radio-card">
                     <input type="radio" name="pType" value="community">
-                    <div class="rc-box">
-                      <strong>살롱·소모임 플랫폼</strong>
-                      <span>티켓팅, 위치 기반 모임 탐색</span>
-                    </div>
+                    <div class="rc-box"><strong>살롱·소모임 플랫폼</strong><span>티켓팅, 위치 기반 탐색</span></div>
                   </label>
-
                   <label class="radio-card">
                     <input type="radio" name="pType" value="b2bweb">
-                    <div class="rc-box">
-                      <strong>B2B 기업 웹 &amp; 메일 자동화</strong>
-                      <span>드림테크형 상단 노출 &amp; 200+ 메일</span>
-                    </div>
+                    <div class="rc-box"><strong>B2B 웹 &amp; 메일 자동화</strong><span>Next.js·Firebase, 문서·메일 자동화</span></div>
                   </label>
-
                   <label class="radio-card">
                     <input type="radio" name="pType" value="ai">
-                    <div class="rc-box">
-                      <strong>사주·심리 AI 모델</strong>
-                      <span>만세력 오행 &amp; LLM 추천 API</span>
-                    </div>
+                    <div class="rc-box"><strong>사주·심리 AI</strong><span>만세력 오행·LLM 추천 API</span></div>
                   </label>
                 </div>
               </div>
 
-              <!-- Scope & Level -->
               <div class="est-step-group">
-                <label class="est-group-label">2. 개발 범위 및 스케일</label>
+                <label class="est-group-label">2 · 개발 범위</label>
                 <div class="radio-card-grid three-col">
                   <label class="radio-card">
                     <input type="radio" name="pScale" value="mvp" checked>
-                    <div class="rc-box">
-                      <strong>MVP 프로토타입</strong>
-                      <span>핵심 기능 검증 중심 (빠른 출시)</span>
-                    </div>
+                    <div class="rc-box"><strong>MVP</strong><span>핵심 기능 검증, 빠른 출시</span></div>
                   </label>
-
                   <label class="radio-card">
                     <input type="radio" name="pScale" value="standard">
-                    <div class="rc-box">
-                      <strong>표준 상용 서비스</strong>
-                      <span>완전한 결제, 관리자 CMS, 보안</span>
-                    </div>
+                    <div class="rc-box"><strong>표준 상용</strong><span>결제·관리자·보안 포함</span></div>
                   </label>
-
                   <label class="radio-card">
                     <input type="radio" name="pScale" value="enterprise">
-                    <div class="rc-box">
-                      <strong>엔터프라이즈 고도화</strong>
-                      <span>대용량 트래픽, 분산 인프라, SLA</span>
-                    </div>
+                    <div class="rc-box"><strong>고도화</strong><span>대용량·분산 인프라</span></div>
                   </label>
                 </div>
               </div>
 
-              <!-- Add-on Features (Including 200+ Bulk Mailer) -->
               <div class="est-step-group">
-                <label class="est-group-label">3. 추가 엔지니어링 옵션</label>
+                <label class="est-group-label">3 · 추가 옵션</label>
                 <div class="checkbox-pill-grid">
-                  <label class="check-pill highlight-pill">
+                  <label class="check-pill">
                     <input type="checkbox" name="opt" value="bulk_mailer" checked>
-                    <span>메일발송 자동화 (200개+ 거래처 가능) (+70만)</span>
+                    <span>메일·문서 발송 자동화 (200+ 거래처)<em>+70만</em></span>
                   </label>
                   <label class="check-pill">
                     <input type="checkbox" name="opt" value="seo" checked>
-                    <span>구글·네이버 1위 SEO 패키지 (+60만)</span>
+                    <span>구글·네이버 SEO 패키지<em>+60만</em></span>
                   </label>
                   <label class="check-pill">
                     <input type="checkbox" name="opt" value="pass">
-                    <span>PASS 본인확인 모듈 연동 (+50만)</span>
+                    <span>본인인증 모듈 연동<em>+50만</em></span>
                   </label>
                   <label class="check-pill">
                     <input type="checkbox" name="opt" value="ai_vision">
-                    <span>AI 얼굴 진위 판별 / 비전 (+80만)</span>
+                    <span>AI 비전·이미지 분석<em>+80만</em></span>
                   </label>
                   <label class="check-pill">
                     <input type="checkbox" name="opt" value="care">
-                    <span>24/7 월간 인프라 유지관리 (+40만)</span>
+                    <span>월간 인프라 유지관리<em>+40만</em></span>
                   </label>
                 </div>
               </div>
 
             </div>
 
-            <!-- Price Output Sticky Panel -->
             <div class="est-right-panel">
-              <div class="result-sticky-box">
-                <span class="res-eyebrow">// ESTIMATED QUOTATION</span>
+              <div class="result-box">
+                <span class="res-eyebrow">예상 견적</span>
                 <div class="res-price-display">
-                  <span class="currency">&#8361;</span>
+                  <span class="currency">₩</span>
                   <strong id="resPrice">5,100,000</strong>
-                  <span class="vat-note">(VAT 별도)</span>
+                  <span class="vat-note">VAT 별도</span>
                 </div>
-
                 <div class="res-specs-list">
-                  <div class="res-spec-item">
-                    <span class="k">예상 개발 기간:</span>
-                    <strong class="v" id="resDuration">약 4주 ~ 5주</strong>
-                  </div>
-                  <div class="res-spec-item">
-                    <span class="k">투입 인력:</span>
-                    <strong class="v">안심향 대표 1인 전담 책임제</strong>
-                  </div>
-                  <div class="res-spec-item">
-                    <span class="k">산출물 이관:</span>
-                    <strong class="v">GitHub 소스코드 100% + 클라우드 권한</strong>
-                  </div>
+                  <div class="res-spec-item"><span class="k">예상 기간</span><strong class="v" id="resDuration">약 4주 ~ 5주</strong></div>
+                  <div class="res-spec-item"><span class="k">투입</span><strong class="v">안심향 1인 전담</strong></div>
+                  <div class="res-spec-item"><span class="k">산출물</span><strong class="v">소스코드 + 인프라 권한 이관</strong></div>
                 </div>
-
-                <button type="button" class="btn-primary-pill btn-block" id="applyEstimateBtn">
-                  이 견적으로 상담 신청하기 &rarr;
-                </button>
-
-                <p class="res-guarantee-note">
-                  * 위 견적은 예상 기준 금액이며, 상세 기능 명세서(SRS) 협의 후 확정됩니다. 안심향 대표가 24시간 이내에 직접 검토 후 연락드립니다.
-                </p>
+                <button type="button" class="btn-primary-pill btn-block" id="applyEstimateBtn">이 견적으로 상담 신청 →</button>
+                <p class="res-note">참고용 예상 금액입니다. 상세 명세 협의 후 확정되며, 영업일 기준 빠른 회신을 목표로 합니다.</p>
               </div>
             </div>
           </form>
@@ -1091,107 +727,91 @@
   </main>
 
   <!-- =========================================================================
-       CLEAN STUDIO FOOTER (STRICTLY REQUESTED LEGAL INFO ONLY)
+       FOOTER (legal info only — per strict rule)
        ========================================================================= -->
   <footer class="studio-footer">
     <div class="container footer-container">
       <div class="footer-left">
         <div class="f-brand">
           <span class="f-name">CODE &amp; MOOD</span>
-          <span class="f-tag">DIGITAL PRODUCT STUDIO</span>
+          <span class="f-tag">디지털 프로덕트 스튜디오</span>
         </div>
         <p class="f-desc">코드로 감각을 짓고, 무드로 프로덕트를 완성합니다.</p>
-        
-        <!-- Strictly Requested Legal Details Only -->
         <div class="f-legal-info">
-          <span><strong>상호 :</strong> 코드앤무드</span>
-          <span class="sep">&bull;</span>
-          <span><strong>대표 :</strong> 안심향</span>
-          <span class="sep">&bull;</span>
-          <span><strong>사업자등록번호 :</strong> 756-10-03318</span>
-          <span class="sep">&bull;</span>
-          <span><strong>대표번호 :</strong> <a href="tel:0502-6827-5011">0502-6827-5011</a></span>
-          <span class="sep">&bull;</span>
-          <span><strong>이메일 :</strong> <a href="mailto:contact@codeandmood.com">contact@codeandmood.com</a></span>
+          <span><strong>상호</strong> 코드앤무드</span>
+          <span class="sep">·</span>
+          <span><strong>대표</strong> 안심향</span>
+          <span class="sep">·</span>
+          <span><strong>사업자등록번호</strong> 756-10-03318</span>
+          <span class="sep">·</span>
+          <span><strong>대표번호</strong> <a href="tel:0502-6827-5011">0502-6827-5011</a></span>
+          <span class="sep">·</span>
+          <span><strong>이메일</strong> <a href="mailto:contact@codeandmood.com">contact@codeandmood.com</a></span>
         </div>
       </div>
-
       <div class="footer-right">
         <div class="f-external-links">
-          <a href="https://github.com/ansimhyang60" target="_blank" rel="noopener noreferrer">GitHub (@ansimhyang60)</a>
-          <a href="https://jackupnaeyeong.notion.site/Portfolio-12f68a59965081968d3adb2b8a826638?pvs=73" target="_blank" rel="noopener noreferrer">Notion Portfolio</a>
+          <a href="https://github.com/ahn-works" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://jackupnaeyeong.notion.site/Portfolio-12f68a59965081968d3adb2b8a826638?pvs=73" target="_blank" rel="noopener noreferrer">Notion</a>
           <a href="https://dreamt2004.com/" target="_blank" rel="noopener noreferrer">dreamt2004.com</a>
         </div>
-        <p class="f-copy">&copy; 2026 CODE &amp; MOOD. All rights reserved.</p>
+        <p class="f-copy">© 2026 CODE &amp; MOOD</p>
       </div>
     </div>
   </footer>
 
-  <!-- =========================================================================
-       MODERN WEB GUIDANCE COMPLIANT MODAL DIALOG (<dialog closedby="any">)
-       ========================================================================= -->
+  <!-- Inquiry Modal -->
   <dialog id="inquiryDialog" class="modern-dialog" closedby="any" aria-labelledby="inquiryDialogTitle">
     <div class="dialog-content-wrap">
       <div class="modal-header">
         <div>
-          <span class="modal-kicker">// DIRECT CONSULTATION</span>
-          <h2 id="inquiryDialogTitle" class="modal-title">프로젝트 상담 및 견적 문의</h2>
+          <span class="modal-kicker">프로젝트 문의</span>
+          <h2 id="inquiryDialogTitle" class="modal-title">상담 · 견적 문의</h2>
         </div>
-        <form method="dialog">
-          <button type="submit" class="modal-close-btn" aria-label="창 닫기">&times;</button>
-        </form>
+        <form method="dialog"><button type="submit" class="modal-close-btn" aria-label="닫기">×</button></form>
       </div>
-
-      <p class="modal-desc">
-        구상 중이신 아이디어나 시스템 요구사항을 남겨주시면, 안심향 대표가 직접 검토 후 24시간 이내에 구체적인 기술 스펙과 견적을 안내해드립니다.
-      </p>
-
+      <p class="modal-desc">아이디어나 요구사항을 남겨주시면 직접 검토 후 기술 스펙과 견적을 안내해드립니다. 전송 시 메일 앱으로 내용이 전달됩니다.</p>
       <form id="inquiryForm" class="modal-form">
         <div class="form-row">
           <div class="form-field">
-            <label for="cName">담당자 성함 / 회사명 <span class="req">*</span></label>
-            <input type="text" id="cName" required placeholder="예: 안심향 대표">
+            <label for="cName">성함 / 회사명 <span class="req">*</span></label>
+            <input type="text" id="cName" required placeholder="예: 홍길동 / ○○기업">
           </div>
           <div class="form-field">
             <label for="cPhone">연락처 <span class="req">*</span></label>
             <input type="tel" id="cPhone" required placeholder="010-0000-0000">
           </div>
         </div>
-
         <div class="form-row">
           <div class="form-field">
-            <label for="cEmail">이메일 주소 <span class="req">*</span></label>
+            <label for="cEmail">이메일 <span class="req">*</span></label>
             <input type="email" id="cEmail" required placeholder="name@company.com">
           </div>
           <div class="form-field">
             <label for="cType">프로젝트 분야 <span class="req">*</span></label>
             <select id="cType" required>
               <option value="dating">소개팅 / 데이팅 앱 (Flutter)</option>
-              <option value="community">살롱 / 취향 소모임 커뮤니티 플랫폼</option>
-              <option value="b2bweb">B2B 기업 홈페이지 &amp; 200+ 메일 자동화 (드림테크형)</option>
-              <option value="ai">사주·심리 AI 모델 개발 &amp; 추천 API</option>
-              <option value="maintenance">기존 시스템 유지보수 &amp; 인프라 이전</option>
+              <option value="community">살롱 / 소모임 커뮤니티</option>
+              <option value="b2bweb">B2B 기업 웹 &amp; 메일 자동화</option>
+              <option value="ai">사주·심리 AI · 추천 API</option>
+              <option value="maintenance">기존 시스템 유지보수·이전</option>
             </select>
           </div>
         </div>
-
         <div class="form-field">
-          <label for="cDesc">프로젝트 개요 및 요청사항 <span class="req">*</span></label>
-          <textarea id="cDesc" rows="4" required placeholder="기능 명세, 희망 런칭 일정, 예산 범위 등을 편하게 적어주세요."></textarea>
+          <label for="cDesc">요청 내용 <span class="req">*</span></label>
+          <textarea id="cDesc" rows="4" required placeholder="기능, 희망 일정, 예산 범위 등을 편하게 적어주세요."></textarea>
         </div>
-
         <div class="modal-btn-row">
           <button type="button" class="btn-cancel" onclick="closeInquiryModal()">취소</button>
-          <button type="submit" class="btn-submit">안심향 대표에게 문의 발송하기</button>
+          <button type="submit" class="btn-submit">메일로 문의 보내기</button>
         </div>
       </form>
     </div>
   </dialog>
 
-  <!-- Toast Notification -->
   <div id="toastNotice" class="toast-popup" role="status" aria-live="polite">
-    <span class="toast-check">&#10003;</span>
-    <span class="toast-text" id="toastMessage">문의가 성공적으로 접수되었습니다.</span>
+    <span class="toast-text" id="toastMessage">메일 앱을 열었습니다.</span>
   </div>
 
   <script src="script.js"></script>

@@ -16,44 +16,45 @@ document.addEventListener('DOMContentLoaded', () => {
    ========================================================================== */
 const PAGE_MAP = {
   home: {
-    title: '홈 (Overview & Highlights)',
+    title: '홈',
     tabs: [
-      { name: '전체 하이라이트', target: 'top' },
-      { name: '2대 플래그십 (데이팅 & 드림테크)', target: 'sec-works-preview' }
+      { name: '개요', target: 'top' },
+      { name: '대표 프로젝트', target: 'sec-works-preview' }
     ]
   },
   about: {
-    title: '회사소개 (대표 안심향 & 4대 원칙)',
+    title: '소개 · 역량',
     tabs: [
-      { name: '안심향 대표 프로필', target: 'sec-profile' },
-      { name: '4대 개발 책임 원칙', target: 'sec-principles' },
-      { name: '365일 고객 케어 시스템', target: 'sec-care' },
-      { name: '실무 경력 & SeSAC AI', target: 'sec-timeline' }
+      { name: '프로필', target: 'sec-profile' },
+      { name: '기술 스택', target: 'sec-skills' },
+      { name: '개발 원칙', target: 'sec-principles' },
+      { name: '고객 관리', target: 'sec-care' },
+      { name: '경력 · 교육', target: 'sec-timeline' }
     ]
   },
   services: {
-    title: '사업 영역 (4대 핵심 분야)',
+    title: '작업 분야',
     tabs: [
-      { name: '01. 소개팅 & 데이팅 앱', target: 'sec-srv-dating' },
-      { name: '02. 취향 살롱 커뮤니티', target: 'sec-srv-community' },
-      { name: '03. 사주·심리 AI 모델', target: 'sec-srv-ai' },
-      { name: '04. B2B 웹 & 200+ 메일 자동화', target: 'sec-srv-b2b' }
+      { name: '소개팅 · 데이팅 앱', target: 'sec-srv-dating' },
+      { name: '살롱 · 소모임', target: 'sec-srv-community' },
+      { name: '사주 · 심리 AI', target: 'sec-srv-ai' },
+      { name: 'B2B 웹 · 자동화', target: 'sec-srv-b2b' }
     ]
   },
   portfolio: {
-    title: '실제 포트폴리오 (Verified Works)',
+    title: '포트폴리오',
     tabs: [
-      { name: '전체 프로젝트 (04)', filter: 'all' },
-      { name: '모바일 데이팅 앱 (Flutter)', filter: 'mobile' },
-      { name: 'B2B 웹 & 200+ 메일 자동화', filter: 'b2b' },
-      { name: 'AI & 공공데이터 OpenAPI', filter: 'ai' }
+      { name: '전체', filter: 'all' },
+      { name: '모바일 앱', filter: 'mobile' },
+      { name: 'B2B 웹 · 자동화', filter: 'b2b' },
+      { name: 'AI · 데이터', filter: 'ai' }
     ]
   },
   estimate: {
-    title: '실시간 견적 & 의뢰 (Estimate)',
+    title: '견적 · 문의',
     tabs: [
       { name: '견적 시뮬레이터', target: 'top' },
-      { name: '1:1 프로젝트 상담 신청', action: 'openModal' }
+      { name: '상담 신청', action: 'openModal' }
     ]
   }
 };
@@ -74,8 +75,10 @@ function initStudioRouter() {
     gnbBtns.forEach(btn => {
       if (btn.dataset.page === pageId) {
         btn.classList.add('active');
+        btn.setAttribute('aria-current', 'page');
       } else {
         btn.classList.remove('active');
+        btn.removeAttribute('aria-current');
       }
     });
 
@@ -336,23 +339,40 @@ function initModernInquiryDialog() {
   if (form) {
     form.addEventListener('submit', (e) => {
       e.preventDefault();
-      const name = document.getElementById('cName').value.trim();
-      const phone = document.getElementById('cPhone').value.trim();
+      const name = (document.getElementById('cName')?.value || '').trim();
+      const phone = (document.getElementById('cPhone')?.value || '').trim();
+      const email = (document.getElementById('cEmail')?.value || '').trim();
+      const typeSel = document.getElementById('cType');
+      const typeText = typeSel ? typeSel.options[typeSel.selectedIndex].text : '';
+      const desc = (document.getElementById('cDesc')?.value || '').trim();
 
       if (!name || !phone) {
-        alert('성함과 연락처를 입력해주세요.');
         return;
       }
 
+      // Build a real mailto so the message is actually sent via the user's mail client.
+      const subject = `[프로젝트 문의] ${name} · ${typeText}`;
+      const bodyLines = [
+        `성함 / 회사명: ${name}`,
+        `연락처: ${phone}`,
+        `이메일: ${email}`,
+        `분야: ${typeText}`,
+        '',
+        '요청 내용:',
+        desc
+      ];
+      const mailto = `mailto:contact@codeandmood.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+
       closeInquiryModal();
       form.reset();
+      window.location.href = mailto;
 
       if (toast && toastMsg) {
-        toastMsg.textContent = `${name} 님의 문의가 성공적으로 접수되었습니다. 24시간 내 안심향 대표가 직접 회신드립니다.`;
+        toastMsg.textContent = '메일 앱을 열었습니다. 전송하시면 접수됩니다.';
         toast.classList.add('show');
         setTimeout(() => {
           toast.classList.remove('show');
-        }, 4500);
+        }, 4000);
       }
     });
   }
