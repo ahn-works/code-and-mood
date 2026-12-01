@@ -273,6 +273,26 @@ em { font-style: normal; color: var(--accent); font-weight: 600; }
 .btn-on-dark { background: #fff; border-color: #fff; color: var(--ink); }
 .btn-on-dark:hover { background: var(--accent-2); border-color: var(--accent-2); color: #fff; }
 
+/* Screenshot strips (real app/product screens) */
+.work-banner { border-radius: var(--radius-md); overflow: hidden; margin-bottom: 24px; border: 1px solid var(--line); }
+.work-banner img { display: block; width: 100%; height: auto; }
+.shot-strip { display: flex; gap: 14px; overflow-x: auto; padding: 2px 0 14px; margin-bottom: 26px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.shot-strip::-webkit-scrollbar { height: 6px; }
+.shot-strip::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 3px; }
+.shot-strip::-webkit-scrollbar-track { background: transparent; }
+.shot { flex: 0 0 auto; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); scroll-snap-align: start; box-shadow: 0 12px 28px -18px rgba(20,20,20,0.45); min-width: 0; }
+.shot img { display: block; width: 100%; height: auto; }
+.shot.ui { width: 320px; }
+.shot.phone { width: 182px; }
+.shot-cap { display: block; font-family: var(--font-mono); font-size: 0.72rem; color: var(--muted); margin-top: 8px; padding: 0 2px; }
+.work-card-dark .shot { border-color: var(--dark-line); background: var(--dark-surface); }
+.work-card-dark .shot-cap { color: var(--dark-muted); }
+.work-card-dark .shot-strip::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); }
+@media (max-width: 768px) {
+  .shot.ui { width: 260px; }
+  .shot.phone { width: 150px; }
+}
+
 .portfolio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .portfolio-grid .work-card:not(.compact) { grid-column: span 2; }
 .work-card.compact { grid-column: span 1; padding: 36px; }
